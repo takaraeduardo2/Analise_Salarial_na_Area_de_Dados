@@ -85,7 +85,8 @@ A aplicação será aberta automaticamente no navegador, geralmente no endereço
 
 ## 🖼️ Prévia da aplicação
 
-[Preview do dashboard](streamlit_printscreen.png)
+<img width="1852" height="805" alt="streamlit_printscreen" src="https://github.com/user-attachments/assets/fd458a70-3bd9-4860-b31a-dc1478b39ff5" />
+
 
 ---
 
